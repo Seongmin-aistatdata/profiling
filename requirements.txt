@@ -1,0 +1,19 @@
+PySide6>=6.8,<7
+pyqtgraph>=0.13.7,<0.15
+numpy>=1.26,<3
+scipy>=1.13,<2
+opencv-contrib-python>=4.10,<5
+mediapipe>=0.10.21,<0.11
+mss>=10,<11
+dxcam>=0.3,<1; sys_platform == 'win32'
+PyAudioWPatch>=0.2.12.7,<0.3; sys_platform == 'win32'
+comtypes>=1.4,<2; sys_platform == 'win32'
+faster-whisper>=1.1,<2
+sherpa-onnx==2.0.1
+av>=14,<16
+librosa>=0.10.2,<0.12
+reportlab>=4.2,<5
+Pillow>=10,<13
+truststore>=0.10,<1
+openai>=2,<3
+python-dotenv>=1,<2

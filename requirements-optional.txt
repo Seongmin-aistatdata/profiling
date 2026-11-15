@@ -1,0 +1,2 @@
+# Optional local English -> Korean translation (download its language package).
+argostranslate>=1.9,<2

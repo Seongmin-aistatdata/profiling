@@ -1,0 +1,12 @@
+{
+  "title": "수사면담 영상분석 결과보고",
+  "subtitle": "질문·발화·관찰된 행동 변화의 시간별 검토",
+  "organization": "수사분석지원시스템",
+  "primary_color": "#183153",
+  "accent_color": "#2563EB",
+  "footer": "개인 기준선 대비 관찰 결과 · 원본과 함께 검토",
+  "summary_note": "이 보고서는 개인 기준선 대비 관찰된 행동 및 음성 변화와 대화 기록을 정리합니다. 변화 점수는 진술의 진위, 범죄 혐의 또는 심리 상태를 판단하는 값이 아닙니다.",
+  "include_transcript": true,
+  "include_gpt_draft": true,
+  "max_event_details": 30
+}
